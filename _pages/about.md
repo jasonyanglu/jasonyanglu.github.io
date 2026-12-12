@@ -16,10 +16,11 @@ I'm now a Tenured Associate Professor and PhD supervisor in Department of Comput
 
 * For undergraduate students, please check [here](http://jasonyanglu.github.io/undergraduate). For postgraduate students, please check [here](http://jasonyanglu.github.io/postgraduate).
 
-* <span style="color:red">**27级硕士生名额已满。28级信息学院、人工智能研究院硕士（面向夏令营、预推免）仍有少量名额，请尽早与我联系（夏令营每年2-5月联系较为合适）。未在邮件中注明“已了解招生简章并愿意接受考核”的均不予回复。**</span>
+* <span style="color:red">**27级硕士生名额已满。28级信息学院（面向夏令营、预推免）仍有少量名额，请尽早与我联系（夏令营每年2-5月联系较为合适）。未在邮件中注明“已了解招生简章并愿意接受考核”的均不予回复。**</span>
 
 
 ## Recent News
+* **Dec 1 2026**: One paper is accepted by AAAI. Congrats to Zihua!
 * **July 10 2026**: One paper is accepted by ACMMM. Congrats to Shihao!
 * **July 3 2026**: One paper is accepted by TPAMI. Congrats to Mengke!
 * **June 18 2026**: One paper is accepted by ECCV. Congrats to Zhiyao!

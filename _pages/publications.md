@@ -15,6 +15,12 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
   Ruichi Zhang, Jiacheng Yang, Ye Liu, Chikai Shang, Mengke Li, Jiang-Xin Shi, Pengkun Wang, Yanbiao Ma, Bo Han, Yiu-ming Cheung, **Yang Lu\***
 
 
+## 2027
+
+- [<span style="color:blue">**AAAI**</span>] SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering  
+  Zihua Yang, Zhencheng Xie, Shuping Zhao, Peng Liu, Yiqun Zhang, and **Yang Lu**  
+  _AAAI Conference on Artificial Intelligence_, Montréal, Canada, February 16-23, 2027. (CCF-A)
+  
 ## 2026
 
 - [<span style="color:blue">**TPAMI**</span>] PI-H2T: Enhancing Long-Tailed Visual Recognition with Permutation-Invariant and Head-to-Tail Feature Fusion  
@@ -44,8 +50,11 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
 - [<span style="color:blue">**SIGKDD**</span>] Uncovering Semantic Metric Space via Large Language Models for Categorical-and-Numerical-Attributed Data Clustering  
  Zihua Yang, Zhencheng Xie, Liang Xie, Yuzhu Ji, Mengke Li, Yiqun Zhang, **Yang Lu**, and Yiu-ming Cheung   
   _ACM SIGKDD Conference on Knowledge Discovery and Data Mining_, Jeju, South Korea, August 9-13, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2608.07881)][[code](https://github.com/develop-yang/GRACE-GRACE-A)]
+- [<span style="color:blue">**SIGKDD**</span>] AnchorMoE: Interpretable Time Series Classification via Anchor-Routed MoE  
+ Tao Xie, Zexi Tan, Haoyi Xiao, Mengke Li, Yiqun Zhang, **Yang Lu**, Cuie Yang, and Yiu-ming Cheung  
+  _ACM SIGKDD Conference on Knowledge Discovery and Data Mining_, Jeju, South Korea, August 9-13, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2606.03631)][[code](https://github.com/kuxit/AnchorMoE)][[doi](https://doi.org/10.1145/3770855.3817786)]
 - [<span style="color:blue">**TMM**</span>] Classifying Long-tailed and Label-noise Data via Disentangling and Unlearning  
- Shu Chen, Xiaoyun Xia, Mengke Li, Yiqun Zhang, **Yang Lu**, and Yiu-ming Cheung  
+ Shu Chen, Xiaoyun Xia, Mengke Li, Yiqun Zhang, **Yang Lu***, and Yiu-ming Cheung  
   _IEEE Transactions on Multimedia_, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2503.11414)]
 - [<span style="color:blue">**AAAI**</span>] Break the Tie: Learning Cluster-Customized Category Relationships for Categorical Data Clustering  
   Mingjie Zhao, Zhanpei Huang, **Yang Lu**, Mengke Li, Yiqun Zhang, Weifeng Su, and Yiu-ming Cheung  

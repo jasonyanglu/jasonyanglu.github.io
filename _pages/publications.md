@@ -17,10 +17,13 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
 
 ## 2027
 
+- [<span style="color:blue">**ICLR**</span>] See What I See: On-Policy Distillation of Visual Evidence, Not Just Words  
+  Shihao Hou, Hongyun Zhou, Chikai Shang, **Yang Lu***, FengXiao Xue, Mengyi Liu, and **Da Chen***  
+  _International Conference on Learning Representations_, San Francisco, USA, April 26–30, 2027. (CCF-A)
+
 - [<span style="color:blue">**AAAI**</span>] SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering  
   Zihua Yang, Zhencheng Xie, Shuping Zhao, Peng Liu, Yiqun Zhang, and **Yang Lu**  
   _AAAI Conference on Artificial Intelligence_, Montréal, Canada, February 16-23, 2027. (CCF-A)
-  
 ## 2026
 
 - [<span style="color:blue">**TPAMI**</span>] PI-H2T: Enhancing Long-Tailed Visual Recognition with Permutation-Invariant and Head-to-Tail Feature Fusion  

@@ -24,6 +24,7 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
 - [<span style="color:blue">**AAAI**</span>] SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering  
   Zihua Yang, Zhencheng Xie, Shuping Zhao, Peng Liu, Yiqun Zhang, and **Yang Lu**  
   _AAAI Conference on Artificial Intelligence_, Montréal, Canada, February 16-23, 2027. (CCF-A)
+
 ## 2026
 
 - [<span style="color:blue">**TPAMI**</span>] PI-H2T: Enhancing Long-Tailed Visual Recognition with Permutation-Invariant and Head-to-Tail Feature Fusion  

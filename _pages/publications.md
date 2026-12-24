@@ -56,6 +56,9 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
 - [<span style="color:blue">**SIGKDD**</span>] AnchorMoE: Interpretable Time Series Classification via Anchor-Routed MoE  
  Tao Xie, Zexi Tan, Haoyi Xiao, Mengke Li, Yiqun Zhang, **Yang Lu**, Cuie Yang, and Yiu-ming Cheung  
   _ACM SIGKDD Conference on Knowledge Discovery and Data Mining_, Jeju, South Korea, August 9-13, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2606.03631)][[code](https://github.com/kuxit/AnchorMoE)][[doi](https://doi.org/10.1145/3770855.3817786)]
+- [<span style="color:blue">**SIGMOD**</span>] Categorical Data Clustering via Value Order Estimated Distance Metric Learning  
+ Yiqun Zhang, Mingjie Zhao, Hong Jia, Mengke Li, **Yang Lu** and Yiu-ming Cheung  
+  _ACM SIGMOD International Conference on Management of Data_, Bengaluru, India, May 31-June 5, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2411.15189)][[code](https://github.com/DAJ0612/OCL_Source_Code)]
 - [<span style="color:blue">**TMM**</span>] Classifying Long-tailed and Label-noise Data via Disentangling and Unlearning  
  Shu Chen, Xiaoyun Xia, Mengke Li, Yiqun Zhang, **Yang Lu***, and Yiu-ming Cheung  
   _IEEE Transactions on Multimedia_, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2503.11414)]
@@ -101,9 +104,6 @@ _ACM Multimedia_, Rio de Janeiro, Brazil, November 10 - 14, 2026. (CCF-A) [[arXi
 - [<span style="color:blue">**ACL**</span>] Visual Evidence Prompting Mitigates Hallucinations in Large Vision-Language Models  
   Wei Li, Zhen Huang, Houqiang Li, Le Lu, **Yang Lu**, Xinmei Tian, Xu Shen, and Jieping Ye  
   _Annual Meeting of the Association for Computational Linguistics_, Vienna, Austria, July 27 - August 1, 2025. (CCF-A) [[doi](https://doi.org/10.18653/v1/2025.acl-long.205)]
-- [<span style="color:blue">**SIGMOD**</span>] Categorical Data Clustering via Value Order Estimated Distance Metric Learning  
-  Yiqun Zhang, Mingjie Zhao, Hong Jia, Mengke Li, **Yang Lu** and Yiu-ming Cheung  
-  _ACM SIGMOD International Conference on Management of Data_, Bengaluru, India, May 31-June 5, 2026. (CCF-A) [[arXiv](https://arxiv.org/abs/2411.15189)][[code](https://github.com/DAJ0612/OCL_Source_Code)]
 - [<span style="color:blue">**AAAI**</span>] Asynchronous Federated Clustering with Unknown Number of Clusters  
   Yunfan Zhang, Yiqun Zhang, **Yang Lu**, Mengke Li, Xi Chen, and Yiu-ming Cheung  
   _AAAI Conference on Artificial Intelligence_, Pennsylvania, USA, February 25 - March 4, 2025. (CCF-A) [[arXiv](https://arxiv.org/abs/2412.20341)][[code](https://github.com/Yunfan-Zhang/AFCL)]
@@ -136,7 +136,7 @@ _ACM Multimedia_, Rio de Janeiro, Brazil, November 10 - 14, 2026. (CCF-A) [[arXi
   _IEEE Transactions on Emerging Topics in Computational Intelligence_, 2025. [[doi](https://doi.org/10.1109/tetci.2025.3598327)]
 - [<span style="color:blue">**TNNLS**</span>] MOOD: Leveraging Out-of-Distribution Data to Enhance Imbalanced Semi-Supervised Learning  
   **Yang Lu**, Xiaolin Huang, Yizhou Chen, Mengke Li, Yan Yan, Chen Gong, and Hanzi Wang  
-  _IEEE Transactions on Neural Networks and Learning Systems_, vol. 31, no. 9, pp. 3525-3539, 2020. (JCR 1区 / CCF-B)   [[doi](https://doi.org/10.1109/tnnls.2025.3573963)]
+  _IEEE Transactions on Neural Networks and Learning Systems_, vol. 31, no. 9, pp. 3525-3539, 2025. (JCR 1区 / CCF-B)   [[doi](https://doi.org/10.1109/tnnls.2025.3573963)]
 - [<span style="color:blue">**NN**</span>] GradToken: Decoupling Tokens with Class-aware Gradient for Visual Explanation of Transformer Network  
   Lin Cheng, Yanjie Liang, **Yang Lu***, and Yiu-ming Cheung  
   _Neural Networks_, vol. 181, 106837, 2025. (JCR 1区 / CCF-B) [[doi](https://doi.org/10.1016/j.neunet.2024.106837)]
